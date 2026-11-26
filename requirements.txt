@@ -1,0 +1,10 @@
+# For an NVIDIA GPU, install PyTorch first with:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu126
+torch
+torchvision
+numpy
+pillow
+scikit-learn
+matplotlib
+tqdm
+gradio
